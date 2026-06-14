@@ -24,4 +24,8 @@ NurvoPOS in the browser cannot talk to USB or network receipt printers directly.
 
 ## For developers
 
-Source and build scripts live in the private NurvoPOS project. This repo is **releases only** — zip installers attached to GitHub Releases.
+Source and build scripts live in the private NurvoPOS project. This repo holds installer zips in `releases/`.
+
+After building in NurvoPOS, run `scripts/publish_print_helper_github.ps1` — it copies zips here automatically.
+
+**Important:** NurvoPOS opens `/releases/latest`. You must also [create a GitHub Release](https://github.com/AbdulSammad1/print-helper/releases/new) (tag `v1.0.0`) and attach the same zip files from `releases/`.
